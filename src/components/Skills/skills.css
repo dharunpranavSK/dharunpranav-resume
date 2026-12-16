@@ -26,10 +26,12 @@
   transition: all 0.2s ease;
   cursor: pointer;
 }
-
 .skill-tag:hover {
-  background: #f7fafc;
-  border-color: #8874ed;
+  background: #6366f1;
+  color: white;
+  border-color: #6366f1;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(99, 102, 241, 0.2);
 }
 
 .section-title {
@@ -50,4 +52,3 @@
   background: #6366f1;
   border-radius: 50%;
 }
-
