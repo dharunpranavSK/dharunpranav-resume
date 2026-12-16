@@ -1,117 +1,216 @@
 import React from 'react';
-import './Sidebar.css'; // We'll create a separate CSS file for Sidebar
+import './Sidebar.css';
+
 import { CgMail } from "react-icons/cg";
 import { FiLink } from "react-icons/fi";
-import { MdLocalPhone } from "react-icons/md"
-import { MdLocationOn } from "react-icons/md";
+import { MdLocalPhone, MdLocationOn } from "react-icons/md";
+
+// Import images from assets folder
+import profileImg from '../assets/dp resume pic.jpg';
+import indianFlag from '../assets/indian flag.png';
+import ukFlag from '../assets/uk flag.png';
+import linkedinLogo from '../assets/LinkedIn logo.png';
+import instagramLogo from '../assets/instagram logo.jpeg';
+import githubLogo from '../assets/github logo.png';
+
 const Sidebar = () => {
   return (
     <div className="sidebar">
-      <div className='component'>
-      <img src="src\assets\dp resume pic.jpg" alt="Profile" className="profile-img" />
-      <h1>Dharun Pranav S K</h1>
-      <h2>Aspiring Software Developer</h2>
-      <p className="quote">
-       
-      </p>
-      <div className='line'></div>
-<div className='personnel-info'>
-    <div className='info'>
-      <div>
-        <CgMail size={30}/>
-      </div>
-      <div>
-      <h4>Email</h4>
-      <p>dharunpranavsk@gmail.com</p>
-      </div>
-      </div>
-      <div className='info'>
-      <div>
-        <FiLink  size={30}/>
-      </div>
-      <div>
-      <h4>Website</h4>
-        <p><a href="https://dharunpranavsk.github.io/LinkVault/" target="_blank" rel="noopener noreferrer">LinkVault</a></p> 
-      </div>
-      </div>
-      <div className='info'>
-      <div>
-        <MdLocalPhone  size={30}/>
-      </div>
-      <div>
-      <h4>Mobile</h4>
-        <p>(+91) 9345509925</p>
-      </div>
-      </div>
-       <div className='info'>
-      <div>
-        <MdLocationOn   size={30}/>
-      </div>
-      <div>
-      <h4>Address</h4>
-      <p><a href="https://www.google.com/search?gs_ssp=eJzj4tTP1TcwqsgyyzJg9OLIS8xNzM5OzAEAQnkGhg&q=namakkal&rlz=1C1RXQR_enIN1088IN1088&oq=namakkal&gs_lcrp=EgZjaHJvbWUqCggBEC4YsQMYgAQyDQgAEAAY4wIYsQMYgAQyCggBEC4YsQMYgAQyCggCEAAYsQMYgAQyBwgDEC4YgAQyBwgEEAAYgAQyEggFEC4YFBivARjHARiHAhiABDINCAYQLhivARjHARiABDINCAcQABiDARixAxiABDIHCAgQLhiABDIQCAkQABiDARixAxiABBiKBdIBCDMwMjdqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8" target="_blank" rel="noopener noreferrer">Namakkal, India</a></p> 
-      </div>
-      </div>
-      <div className='line'></div>
-    </div>
-      <div>
-        <h3>Languages</h3>
-        <div className='info'>
-      <div>
-      <img src="src\assets\indian flag.png" alt="Profile" className="language-img" />
-      </div>
-      <div>
-      <h4>Tamil</h4>
-      <p>Native</p>
-      </div>
-      </div>
-      <div className='info'>
-      <div>
-      <img src="src\assets\uk flag.png" alt="Profile" className="language-img" />
-      </div>
-      <div>
-      <h4>Engilsh</h4>
-      <p>Professional Working</p>
-      </div>
-      </div>
-      </div>
-      <div className='line'></div>
-    <div>
+      <div className="component">
 
-    </div>
-    <div>
-      <h3>Social</h3>
-      
-    <div className='info'>
-    <div>
-      <img src="src\assets\LinkedIn logo.png" alt="Profile" className="language-img" />
-      </div>
-      <div>
-      <h4>Linked In</h4>
-      <p><a href="https://www.linkedin.com/in/dharunpranavsk/" target="_blank" rel="noopener noreferrer">dharunpranavsk</a></p> 
-      </div>
-      </div>
-      <div className='info'>
-      <div>
-      <img src="src\assets\instagram logo.jpeg" alt="Profile" className="language-img" />
-      </div>
-      <div>
-      <h4>Instagram</h4>
-      <p><a href="https://www.instagram.com/dharun_pranav/">dharun_pranav</a></p> 
-      </div>
-      </div>
-      <div className='info'>
-      <div>
-      <img src="src\assets\github logo.png" alt="Profile" className="language-img" />
-      </div>
-      <div>
-      <h4>Git Hub</h4>
-      <p><a href="https://github.com/dharunpranavSK/" target="_blank" rel="noopener noreferrer">dharunpranavSK</a></p> 
-      </div>
-      </div>
-      </div>
-     
-      <div className='line'></div>
+        {/* Profile Section */}
+        <img
+          src={profileImg}
+          alt="Dharun Pranav Profile"
+          className="profile-img"
+        />
+
+        <h1>Dharun Pranav S K</h1>
+        <h2>Aspiring Software Developer</h2>
+
+        <p className="quote"></p>
+
+        <div className="line"></div>
+
+        {/* Personal Information */}
+        <div className="personnel-info">
+
+          {/* Email */}
+          <div className="info">
+            <div>
+              <CgMail size={30} />
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p>dharunpranavsk@gmail.com</p>
+            </div>
+          </div>
+
+          {/* Website */}
+          <div className="info">
+            <div>
+              <FiLink size={30} />
+            </div>
+            <div>
+              <h4>Website</h4>
+              <p>
+                <a
+                  href="https://dharunpranavsk.github.io/LinkVault/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  LinkVault
+                </a>
+              </p>
+            </div>
+          </div>
+
+          {/* Mobile */}
+          <div className="info">
+            <div>
+              <MdLocalPhone size={30} />
+            </div>
+            <div>
+              <h4>Mobile</h4>
+              <p>(+91) 9345509925</p>
+            </div>
+          </div>
+
+          {/* Address */}
+          <div className="info">
+            <div>
+              <MdLocationOn size={30} />
+            </div>
+            <div>
+              <h4>Address</h4>
+              <p>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Namakkal%2C+India"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Namakkal, India
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <div className="line"></div>
+        </div>
+
+        {/* Languages Section */}
+        <div>
+          <h3>Languages</h3>
+
+          {/* Tamil */}
+          <div className="info">
+            <div>
+              <img
+                src={indianFlag}
+                alt="Indian Flag"
+                className="language-img"
+              />
+            </div>
+            <div>
+              <h4>Tamil</h4>
+              <p>Native</p>
+            </div>
+          </div>
+
+          {/* English */}
+          <div className="info">
+            <div>
+              <img
+                src={ukFlag}
+                alt="UK Flag"
+                className="language-img"
+              />
+            </div>
+            <div>
+              <h4>English</h4>
+              <p>Professional Working</p>
+            </div>
+          </div>
+        </div>
+
+        <div className="line"></div>
+
+        {/* Social Section */}
+        <div>
+          <h3>Social</h3>
+
+          {/* LinkedIn */}
+          <div className="info">
+            <div>
+              <img
+                src={linkedinLogo}
+                alt="LinkedIn"
+                className="language-img"
+              />
+            </div>
+            <div>
+              <h4>LinkedIn</h4>
+              <p>
+                <a
+                  href="https://www.linkedin.com/in/dharunpranavsk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  dharunpranavsk
+                </a>
+              </p>
+            </div>
+          </div>
+
+          {/* Instagram */}
+          <div className="info">
+            <div>
+              <img
+                src={instagramLogo}
+                alt="Instagram"
+                className="language-img"
+              />
+            </div>
+            <div>
+              <h4>Instagram</h4>
+              <p>
+                <a
+                  href="https://www.instagram.com/dharun_pranav/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  dharun_pranav
+                </a>
+              </p>
+            </div>
+          </div>
+
+          {/* GitHub */}
+          <div className="info">
+            <div>
+              <img
+                src={githubLogo}
+                alt="GitHub"
+                className="language-img"
+              />
+            </div>
+            <div>
+              <h4>GitHub</h4>
+              <p>
+                <a
+                  href="https://github.com/dharunpranavSK/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  dharunpranavSK
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="line"></div>
+
       </div>
     </div>
   );
