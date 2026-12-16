@@ -17,7 +17,7 @@ const educationData = [
   {
     school: "Bannari Amman Institute of Technology",
     degree: "B.Tech AI&DS",
-    score: "8.41/10 CGPA for the 2022 - 2026",
+    score: "8.25 CGPA for the 2022 - 2026",
     logo: "\BITLogo.png?height=50&width=50"
   }
 ];
