@@ -5,13 +5,13 @@ import { CgMail } from "react-icons/cg";
 import { FiLink } from "react-icons/fi";
 import { MdLocalPhone, MdLocationOn } from "react-icons/md";
 
-// Import images from assets folder
-import profileImg from '../assets/dp resume pic.jpg';
-import indianFlag from '../assets/indian flag.png';
-import ukFlag from '../assets/uk flag.png';
-import linkedinLogo from '../assets/LinkedIn logo.png';
-import instagramLogo from '../assets/instagram logo.jpeg';
-import githubLogo from '../assets/github logo.png';
+// Correct image imports
+import profileImg from '../../assets/dp resume pic.jpg';
+import indianFlag from '../../assets/indian flag.png';
+import ukFlag from '../../assets/uk flag.png';
+import linkedinLogo from '../../assets/LinkedIn logo.png';
+import instagramLogo from '../../assets/instagram logo.jpeg';
+import githubLogo from '../../assets/github logo.png';
 
 const Sidebar = () => {
   return (
